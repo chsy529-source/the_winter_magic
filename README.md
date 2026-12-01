@@ -1,5 +1,3 @@
-# the_winter_magic
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
